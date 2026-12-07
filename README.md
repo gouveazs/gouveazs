@@ -33,6 +33,10 @@ Conhecimentos iniciais em Go e básicos de servidores.
 
 </div>
 
+<div align="center">
+  <img src="https://i.pinimg.com/originals/9c/e9/c2/9ce9c25f059ea8002b7b0bff1dc552c1.gif" width="280" alt="Animação em pixel art de um notebook conectado a um monitor" />
+</div>
+
 ## 🚧 Projetos em destaque
 
 ### 🏋️ [JustLift](https://github.com/gabrielvicentm/JustLift)
