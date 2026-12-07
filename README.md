@@ -35,16 +35,4 @@ Também gosto de criar **jogos 2D e 3D na Godot e na Unreal Engine**, e tenho ba
   <img src="https://i.pinimg.com/originals/9c/e9/c2/9ce9c25f059ea8002b7b0bff1dc552c1.gif" width="280" alt="Animação em pixel art de um notebook conectado a um monitor" />
 </div>
 
-## Projetos em destaque
 
-### JustLift](https://github.com/gabrielvicentm/JustLift)
-
-Aplicativo de registro de treinos com recursos sociais e gamificação. Colaboro em diferentes partes da aplicação, conforme as demandas do projeto.
-
-**Tecnologias do projeto:** React Native · Expo · TypeScript · Node.js · PostgreSQL
-
-### [Casa das Folhas](https://github.com/gouveazs/turbo-enigma)
-
-Jogo investigativo no terminal: reúna pistas, interrogue suspeitos e decida quem acusar.
-
-**Tecnologias do projeto:** C++ · SQLite
